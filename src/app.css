@@ -90,6 +90,10 @@ math {
 	@apply rounded-lg;
 }
 
+.open-webui-branding-text{
+	font-size: 9px;
+}
+
 input::placeholder {
 	direction: auto;
 }
